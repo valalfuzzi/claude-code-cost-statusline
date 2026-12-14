@@ -1,5 +1,7 @@
 [Español](README.es.md) · **English**
 
+![claude-code-cost-statusline](assets/banner-en.png)
+
 # Claude Code Cost Status Line
 
 A status line for Claude Code that shows the model, how much context you've used and have left, and what this session and today have cost.

@@ -1,5 +1,7 @@
 **Español** · [English](README.md)
 
+![claude-code-cost-statusline](assets/banner.png)
+
 # Barra de costo para Claude Code
 
 Una línea de estado para Claude Code que muestra el modelo, cuánto contexto llevas usado y cuánto te queda, y lo que van costando esta sesión y el día de hoy.
