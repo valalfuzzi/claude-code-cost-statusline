@@ -1,6 +1,6 @@
 [Español](README.es.md) · **English**
 
-![claude-code-cost-statusline](assets/banner-en.png)
+![claude-code-cost-statusline](assets/banner-en.gif)
 
 # Claude Code Cost Status Line
 

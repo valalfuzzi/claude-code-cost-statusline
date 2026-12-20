@@ -1,6 +1,6 @@
 **Español** · [English](README.md)
 
-![claude-code-cost-statusline](assets/banner.png)
+![claude-code-cost-statusline](assets/banner.gif)
 
 # Barra de costo para Claude Code
 
